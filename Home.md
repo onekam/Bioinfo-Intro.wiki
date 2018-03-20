@@ -29,7 +29,7 @@ Zhao, X., Emery, S.B., Myers, B., Kidd, J.M., Mills, & R.E. (2016). Resolving co
 | March 12th | Caicedo et al. paper |
 | March 19th | Badal et al. paper |
 | March 26th | Badal et al. paper |
-| April 2nd | Put finishing touches on paper, website |
+| April 2nd | Put finishing touches on paper, website, presentation |
 | April 9th | Student Scholars Day April 11th; Final report due: April 13th |
 | April 16th | Buffer week / finishing touches |
 | April 23rd | Final exam week |
